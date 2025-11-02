@@ -1,0 +1,8 @@
+{
+  "M": "M02",
+  "alpha": 0.1,
+  "target_cov": 0.9,
+  "pos_coverage": 0.904664,
+  "mean_set_size": 7.344225,
+  "hamming_acc_cp": 0.517958
+}

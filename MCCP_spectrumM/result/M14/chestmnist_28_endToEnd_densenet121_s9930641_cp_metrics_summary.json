@@ -1,0 +1,8 @@
+{
+  "M": "M14",
+  "alpha": 0.1,
+  "target_cov": 0.9,
+  "pos_coverage": 0.906784,
+  "mean_set_size": 8.897339,
+  "hamming_acc_cp": 0.407244
+}
